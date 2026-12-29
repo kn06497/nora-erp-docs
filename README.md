@@ -4,6 +4,8 @@ Manual de uso y administración de Nora ERP, en español e inglés. Es un sitio 
 
 *User and administration manual for Nora ERP, in Spanish and English.*
 
+**Sitio publicado · Live site:** https://docs-erp.nora-solutions.net/
+
 ## Ver y editar
 
 Necesitas Node.js 20 o superior.
