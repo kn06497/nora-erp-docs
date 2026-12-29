@@ -1,0 +1,38 @@
+:root {
+  --vp-c-brand-1: #0b57c2;
+  --vp-c-brand-2: #1268dc;
+  --vp-c-brand-3: #0b57c2;
+  --vp-c-brand-soft: rgba(18, 104, 220, 0.12);
+  --vp-nav-logo-height: 28px;
+  --nora-navy: #0f1a2e;
+  --nora-orange: #ff6b1a;
+}
+
+.dark {
+  --vp-c-brand-1: #7db4ff;
+  --vp-c-brand-2: #9cc6ff;
+  --vp-c-brand-3: #1268dc;
+  --vp-c-brand-soft: rgba(125, 180, 255, 0.16);
+  --vp-c-bg: #0f1a2e;
+  --vp-c-bg-alt: #0b1424;
+  --vp-c-bg-elv: #16243d;
+  --vp-c-bg-soft: #16243d;
+}
+
+.VPNavBar { border-top: 3px solid var(--nora-orange); }
+
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+.vp-doc img:focus-visible { outline: 3px solid var(--vp-c-brand-1); outline-offset: 3px; }
+
+/* Capturas de un solo panel */
+.vp-doc img[src*='/ivrp_']:not([src*='ivrp_api']) { max-width: min(100%, 380px); }
+
+.vp-doc td:first-child { min-width: 9rem; }
+
+.zoom { max-width: none; max-height: none; width: 100vw; height: 100vh; padding: 0; border: 0; background: rgba(9, 16, 30, 0.92); }
+.zoom button { display: grid; place-items: center; width: 100%; min-height: 100%; padding: 2vmin; cursor: zoom-out; }
+.zoom img { max-width: 96vw; max-height: 94vh; border-radius: 6px; }

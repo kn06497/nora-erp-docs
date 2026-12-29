@@ -1,0 +1,15 @@
+{
+  "name": "nora-erp-docs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nora ERP user and administration manual (Spanish and English)",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/check.mjs --build",
+    "preview": "vitepress preview docs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": { "vitepress": "1.6.4" }
+}
